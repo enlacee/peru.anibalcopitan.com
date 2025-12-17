@@ -49,7 +49,7 @@
         .container {
             position: relative;
             z-index: 1;
-            max-width: 1400px;
+            max-width: 800px;
             margin: 0 auto;
             padding: 40px 20px;
         }
@@ -556,23 +556,27 @@
                         </div>
                         <div class="terminal-line">
                             <span class="output-key">OS:</span>
-                            <span class="output-value">Debian 12 (bookworm)</span>
+                            <span class="output-value">Raspbian GNU/Linux 10 (buster) armv</span>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="output-key">Host:</span>
+                            <span class="output-value">Raspberry Pi 3 Model B Rev 1.2</span>
                         </div>
                         <div class="terminal-line">
                             <span class="output-key">Kernel:</span>
-                            <span class="output-value">6.1.0-27-amd64</span>
+                            <span class="output-value">5.10.103-v7+</span>
                         </div>
                         <div class="terminal-line">
                             <span class="output-key">Uptime:</span>
-                            <span class="output-value">15 days, 7:23</span>
+                            <span class="output-value">20 hours, 20 mins</span>
                         </div>
                         <div class="terminal-line">
                             <span class="output-key">CPU:</span>
-                            <span class="output-value">Intel Xeon E5-2680 v4 (4 cores)</span>
+                            <span class="output-value">BCM2835 (4) @ 1.200GHz</span>
                         </div>
                         <div class="terminal-line">
                             <span class="output-key">Memory:</span>
-                            <span class="output-value">8GB DDR4</span>
+                            <span class="output-value">507MiB / 923MiB</span>
                         </div>
                         <div class="terminal-line">
                             <span class="output-key">IP:</span>
@@ -586,28 +590,28 @@
                     <div class="stat-item">
                         <div class="stat-header">
                             <span class="stat-label">CPU Usage</span>
-                            <span class="stat-value">23%</span>
+                            <span class="stat-value">7%</span>
                         </div>
                         <div class="stat-bar">
-                            <div class="stat-fill" style="width: 23%"></div>
+                            <div class="stat-fill" style="width: 7%"></div>
                         </div>
                     </div>
                     <div class="stat-item">
                         <div class="stat-header">
                             <span class="stat-label">RAM Usage</span>
-                            <span class="stat-value">3.2GB / 8GB (40%)</span>
+                            <span class="stat-value">507M / 923M (60%)</span>
                         </div>
                         <div class="stat-bar">
-                            <div class="stat-fill" style="width: 40%"></div>
+                            <div class="stat-fill" style="width: 60%"></div>
                         </div>
                     </div>
                     <div class="stat-item">
                         <div class="stat-header">
                             <span class="stat-label">Disk Usage</span>
-                            <span class="stat-value">45GB / 160GB (28%)</span>
+                            <span class="stat-value">20GB / 57GB (28%)</span>
                         </div>
                         <div class="stat-bar">
-                            <div class="stat-fill" style="width: 28%"></div>
+                            <div class="stat-fill" style="width: 37%"></div>
                         </div>
                     </div>
                 </div>
@@ -667,130 +671,8 @@
                 <div class="ssh-command">
                     <div class="ssh-command-label">🔐 Acceso SSH</div>
                     <div class="ssh-command-box">
-                        <code class="ssh-command-text" id="sshPeru">ssh admin@peru.anibalcopitan.com</code>
+                        <code class="ssh-command-text" id="sshPeru">ssh admin@peru.anibalcopitan.com -p 22</code>
                         <button class="copy-btn" onclick="copySSH('sshPeru')">Copiar</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- VPS CHILE -->
-            <div class="server-card">
-                <div class="server-header">
-                    <div class="server-title">
-                        <span class="flag">🇨🇱</span>
-                        <div>
-                            <h2>VPS Chile</h2>
-                            <span class="location">Santiago, Chile (UTC-3)</span>
-                        </div>
-                    </div>
-                    <div class="status-badge">
-                        <div class="status-dot"></div>
-                        <span>Online</span>
-                    </div>
-                </div>
-
-                <!-- Terminal -->
-                <div class="terminal">
-                    <div class="terminal-header">
-                        <div class="terminal-dot"></div>
-                        <div class="terminal-dot"></div>
-                        <div class="terminal-dot"></div>
-                    </div>
-                    <div class="terminal-body">
-                        <div class="terminal-line">
-                            <span class="prompt">$</span>
-                            <span class="command">neofetch</span>
-                        </div>
-                        <div class="terminal-line">
-                            <span class="output-key">OS:</span>
-                            <span class="output-value">Ubuntu 22.04.3 LTS</span>
-                        </div>
-                        <div class="terminal-line">
-                            <span class="output-key">Kernel:</span>
-                            <span class="output-value">5.15.0-91-generic</span>
-                        </div>
-                        <div class="terminal-line">
-                            <span class="output-key">Uptime:</span>
-                            <span class="output-value">23 days, 14:52</span>
-                        </div>
-                        <div class="terminal-line">
-                            <span class="output-key">CPU:</span>
-                            <span class="output-value">AMD EPYC 7542 (6 cores)</span>
-                        </div>
-                        <div class="terminal-line">
-                            <span class="output-key">Memory:</span>
-                            <span class="output-value">16GB DDR4</span>
-                        </div>
-                        <div class="terminal-line">
-                            <span class="output-key">IP:</span>
-                            <span class="output-value">152.xxx.xxx.xxx</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Stats -->
-                <div class="stats-section">
-                    <div class="stat-item">
-                        <div class="stat-header">
-                            <span class="stat-label">CPU Usage</span>
-                            <span class="stat-value">18%</span>
-                        </div>
-                        <div class="stat-bar">
-                            <div class="stat-fill" style="width: 18%"></div>
-                        </div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-header">
-                            <span class="stat-label">RAM Usage</span>
-                            <span class="stat-value">5.8GB / 16GB (36%)</span>
-                        </div>
-                        <div class="stat-bar">
-                            <div class="stat-fill" style="width: 36%"></div>
-                        </div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-header">
-                            <span class="stat-label">Disk Usage</span>
-                            <span class="stat-value">89GB / 240GB (37%)</span>
-                        </div>
-                        <div class="stat-bar">
-                            <div class="stat-fill" style="width: 37%"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Services -->
-                <div class="services-section">
-                    <h3>⚡ Servicios Activos</h3>
-                    <div class="services-list">
-                        <div class="service-item">
-                            <div class="service-name">Samba</div>
-                            <div class="service-desc">File sharing</div>
-                            <div class="tooltip learn-tooltip">
-                                💡 Samba permite compartir archivos entre sistemas Windows, Linux y Mac en tu red.
-                            </div>
-                        </div>
-                    </div>
-                    <div style="margin-top: 15px; padding: 12px; background: rgba(255, 190, 11, 0.1); border-left: 3px solid #ffbe0b; border-radius: 8px; color: #ffbe0b; font-size: 0.9em;">
-                        ⚠️ Servidor en configuración inicial. Próximamente más servicios.
-                    </div>
-                </div>
-
-                <!-- Learn Section -->
-                <div class="learn-section" id="learnChile">
-                    <h4>🎓 ¿Cómo conectarte?</h4>
-                    <p><strong>Paso 1:</strong> Abre tu terminal (cmd en Windows, Terminal en Mac/Linux)</p>
-                    <p><strong>Paso 2:</strong> Copia el comando SSH de abajo</p>
-                    <p><strong>Paso 3:</strong> Pégalo en tu terminal y presiona Enter</p>
-                    <p><strong>Paso 4:</strong> Ingresa tu contraseña cuando te la solicite</p>
-                </div>
-
-                <!-- SSH Command -->
-                <div class="ssh-command">
-                    <div class="ssh-command-label">🔐 Acceso SSH</div>
-                    <div class="ssh-command-box">
-                        <code class="ssh-command-text" id="sshChile">ssh admin@chile.anibalcopitan.com</code>
-                        <button class="copy-btn" onclick="copySSH('sshChile')">Copiar</button>
                     </div>
                 </div>
             </div>
